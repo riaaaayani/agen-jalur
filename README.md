@@ -53,7 +53,7 @@ NumPy, SciPy, Matplotlib, scikit-fuzzy, NetworkX, packaging.
 Judul: `101102400025_Ria Rahmadani_Demo-KB` (akses: siapa saja yang memiliki tautan).
 
 - Tautan repositori: github.com/riaaaayani/agen-jalur
-- Tautan video: [ISI]
+- Tautan video: https://youtu.be/Vzt1lvsYDGU?is=EgE0YaY3gsmb0qxl
 
 ## Bantuan AI
 
